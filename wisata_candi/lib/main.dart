@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 import 'screens/home_screen.dart';
 import 'screens/main_screen.dart';
 import 'screens/sign_in_screen.dart';
@@ -30,8 +30,7 @@ class MyApp extends StatelessWidget {
         ),
         useMaterial3: true,
       ),
-      home: MainScreen(),
-      initialRoute: '/',
+      home: const MainScreen(),
       routes: {
         '/homescreen': (context) => const HomeScreen(),
         '/signin': (context) => const SignInScreen(),
